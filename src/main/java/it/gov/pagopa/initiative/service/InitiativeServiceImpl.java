@@ -759,6 +759,7 @@ public class InitiativeServiceImpl extends InitiativeServiceRoot implements Init
                 .endDate(item.getEndDate())
                 .onboardStatus(item.getOnboardStatus())
                 .atecoCodes(item.getAtecoCodes())
+                .merchantsBlacklist(item.isMerchantsBlacklist())
                 .build();
     }
 

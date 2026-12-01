@@ -167,7 +167,8 @@ public class InitiativeRepositoryExtendedImpl implements InitiativeRepositoryExt
                         INITIATIVE_NAME,
                         STATUS,
                         ORGANIZATION_NAME,
-                        ATECO_CODES
+                        ATECO_CODES,
+                        "merchantsBlacklist"
                 )
 
                 .and(
