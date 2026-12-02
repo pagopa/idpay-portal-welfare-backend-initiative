@@ -32,6 +32,7 @@ public class InitiativeRepositoryExtendedImpl implements InitiativeRepositoryExt
     private static final String INITIATIVE_NAME = "initiativeName";
     private static final String ORGANIZATION_NAME = "organizationName";
     private static final String ATECO_CODES = "atecoCodes";
+    private static final String MERCHANTS_BLACKLIST = "merchantsBlacklist";
     private static final String GENERAL_END_DATE = "general.endDate";
 
     private static final String ONBOARD_STATUS = "onboardStatus";
@@ -168,7 +169,7 @@ public class InitiativeRepositoryExtendedImpl implements InitiativeRepositoryExt
                         STATUS,
                         ORGANIZATION_NAME,
                         ATECO_CODES,
-                        "merchantsBlacklist"
+                        MERCHANTS_BLACKLIST
                 )
 
                 .and(
