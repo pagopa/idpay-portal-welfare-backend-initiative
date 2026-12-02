@@ -51,5 +51,6 @@ public class Initiative {
     @Max(100)
     private Integer rewardBatchControlThreshold;
     private List<String> atecoCodes;
+    private boolean merchantsBlacklist;
     private String emailFlux;
 }
