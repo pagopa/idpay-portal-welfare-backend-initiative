@@ -496,13 +496,17 @@ class InitiativeDTOsToModelMapperTest {
     }
 
     @Test
-    void toInitiativeGeneral_withVoucherDurationDays() {
+    void toInitiativeGeneral_withVoucherConfiguration() {
         InitiativeGeneralDTO initiativeGeneral = createStep1InitiativeInfoDTOonlyInfoGeneral();
         initiativeGeneral.setVoucherDurationDays(30);
+        initiativeGeneral.setDynamicVoucherEnabled(true);
+        initiativeGeneral.setAuthorizationExpirationMinutes(15);
         Initiative initiativeActual = initiativeDTOsToModelMapper.toInitiative(initiativeGeneral);
 
         assertNotNull(initiativeActual.getGeneral());
         assertEquals(30, initiativeActual.getGeneral().getVoucherDurationDays());
+        assertEquals(true, initiativeActual.getGeneral().getDynamicVoucherEnabled());
+        assertEquals(15, initiativeActual.getGeneral().getAuthorizationExpirationMinutes());
     }
 
     private void createInitiativeBaseFields(Initiative initiative) {
