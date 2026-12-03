@@ -22,4 +22,5 @@ public class InitiativePageItem {
     private String onboardStatus;
     private Integer onboardStatusOrder;
     private List<String> atecoCodes;
+    private boolean merchantsBlacklist;
 }

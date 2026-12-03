@@ -108,6 +108,7 @@ public class InitiativeDTO   {
 
   @JsonProperty("atecoCodes")
   private List<String> atecoCodes;
+  private boolean merchantsBlacklist;
 
   @JsonProperty("emailFlux")
   private String emailFlux;
