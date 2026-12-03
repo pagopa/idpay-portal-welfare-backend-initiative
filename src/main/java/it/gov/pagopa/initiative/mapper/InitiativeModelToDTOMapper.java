@@ -190,6 +190,8 @@ public class InitiativeModelToDTOMapper {
                 .descriptionMap(general.getDescriptionMap())
                 .productTypeBudget(general.getProductTypeBudgetCents() != null ? productTypeBudgetCentsToEuro(general.getProductTypeBudgetCents()) : null)
                 .voucherDurationDays(general.getVoucherDurationDays())
+                .dynamicVoucherEnabled(general.getDynamicVoucherEnabled())
+                .authorizationExpirationMinutes(general.getAuthorizationExpirationMinutes())
                 .initiativeSeries(general.getInitiativeSeries())
                 .checkPastOnboardingsSeries(general.getCheckPastOnboardingsSeries())
                 .pdfVoucherTemplate(general.getPdfVoucherTemplate())

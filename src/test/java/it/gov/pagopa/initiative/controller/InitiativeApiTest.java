@@ -386,6 +386,21 @@ class InitiativeApiTest {
         verify(initiativeService, never()).updateInitiativeGeneralInfo(any(), any(), any(), any(), anyBoolean());
     }
 
+    @ParameterizedTest
+    @ValueSource(ints = {0, -1})
+    void updateInitiativeGeneralInfo_withNotPositiveAuthorizationExpirationMinutes_statusBadRequest(int minutes) throws Exception {
+        InitiativeGeneralDTO request = createInitiativeGeneralDTO(false);
+        request.setAuthorizationExpirationMinutes(minutes);
+
+        mvc.perform(put(BASE_URL + String.format(PUT_INITIATIVE_GENERAL_INFO_URL, ORGANIZATION_ID, INITIATIVE_ID))
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(request))
+                        .accept(MediaType.APPLICATION_JSON))
+                .andExpect(status().isBadRequest());
+
+        verify(initiativeService, never()).updateInitiativeGeneralInfo(any(), any(), any(), any(), anyBoolean());
+    }
+
     @Test
     void updateInitiativeAdditionalInfo_statusNoContent() throws Exception {
         Initiative initiative = createStep1Initiative();
