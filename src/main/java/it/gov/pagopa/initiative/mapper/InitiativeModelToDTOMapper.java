@@ -153,6 +153,7 @@ public class InitiativeModelToDTOMapper {
         initiativeDto.setTrxRule(this.toTrxRuleDTO(initiative.getTrxRule()));
         initiativeDto.setRefundRule(this.toInitiativeRefundRuleDTO(initiative.getRefundRule()));
         initiativeDto.setAtecoCodes(initiative.getAtecoCodes());
+        initiativeDto.setMerchantsBlacklist(initiative.isMerchantsBlacklist());
         initiativeDto.setEmailFlux(initiative.getEmailFlux());
         return initiativeDto;
     }
@@ -189,6 +190,8 @@ public class InitiativeModelToDTOMapper {
                 .descriptionMap(general.getDescriptionMap())
                 .productTypeBudget(general.getProductTypeBudgetCents() != null ? productTypeBudgetCentsToEuro(general.getProductTypeBudgetCents()) : null)
                 .voucherDurationDays(general.getVoucherDurationDays())
+                .dynamicVoucherEnabled(general.getDynamicVoucherEnabled())
+                .authorizationExpirationMinutes(general.getAuthorizationExpirationMinutes())
                 .initiativeSeries(general.getInitiativeSeries())
                 .checkPastOnboardingsSeries(general.getCheckPastOnboardingsSeries())
                 .pdfVoucherTemplate(general.getPdfVoucherTemplate())

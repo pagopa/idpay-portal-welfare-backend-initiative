@@ -82,6 +82,8 @@ public class InitiativeDTOsToModelMapper {
                 .descriptionMap(generalDTO.getDescriptionMap())
                 .productTypeBudgetCents(generalDTO.getProductTypeBudget() != null ? productTypeBudgetToCents(generalDTO.getProductTypeBudget()) : null)
                 .voucherDurationDays(generalDTO.getVoucherDurationDays())
+                .dynamicVoucherEnabled(generalDTO.getDynamicVoucherEnabled())
+                .authorizationExpirationMinutes(generalDTO.getAuthorizationExpirationMinutes())
                 .initiativeSeries(generalDTO.getInitiativeSeries())
                 .checkPastOnboardingsSeries(generalDTO.getCheckPastOnboardingsSeries())
                 .pdfVoucherTemplate(generalDTO.getPdfVoucherTemplate())

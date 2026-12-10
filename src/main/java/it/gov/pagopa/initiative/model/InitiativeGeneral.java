@@ -43,6 +43,8 @@ public class InitiativeGeneral {
      * Validity in days of the extended-authorization voucher (nullable)
      */
     private Integer voucherDurationDays;
+    private Boolean dynamicVoucherEnabled;
+    private Integer authorizationExpirationMinutes;
     /**
      * Label identifying the program/series the initiative belongs to
      */

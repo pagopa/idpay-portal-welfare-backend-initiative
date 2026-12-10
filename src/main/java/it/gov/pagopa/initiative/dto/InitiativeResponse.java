@@ -21,4 +21,5 @@ public class InitiativeResponse {
     private LocalDate endDate;
     private String onboardStatus;
     private List<String> atecoCodes;
+    private boolean merchantsBlacklist;
 }
