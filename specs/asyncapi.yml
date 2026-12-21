@@ -189,6 +189,12 @@ components:
           nullable: true
           description: "Validity in days of the extended-authorization voucher; when absent the consumer default applies"
           example: 30
+        maxTrx:
+          type: integer
+          format: int64
+          nullable: true
+          description: "Maximum number of purchases on the same budget; null or greater than 1 means multi-purchase, 1 single-use"
+          example: 5
         initiativeSeries:
           type: string
           description: "Label identifying the program/series the initiative belongs to"

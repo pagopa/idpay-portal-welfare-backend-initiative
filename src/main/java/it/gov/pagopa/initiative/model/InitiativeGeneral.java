@@ -46,6 +46,11 @@ public class InitiativeGeneral {
     private Boolean dynamicVoucherEnabled;
     private Integer authorizationExpirationMinutes;
     /**
+     * Maximum number of purchases on the same budget: null or greater than 1 means multi-purchase,
+     * 1 single-use. Published to idpay-reward-calculator, which stores it in reward_rule.
+     */
+    private Long maxTrx;
+    /**
      * Label identifying the program/series the initiative belongs to
      */
     private String initiativeSeries;
