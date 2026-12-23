@@ -84,7 +84,6 @@ public class InitiativeDTOsToModelMapper {
                 .voucherDurationDays(generalDTO.getVoucherDurationDays())
                 .dynamicVoucherEnabled(generalDTO.getDynamicVoucherEnabled())
                 .authorizationExpirationMinutes(generalDTO.getAuthorizationExpirationMinutes())
-                .maxTrx(generalDTO.getMaxTrx())
                 .initiativeSeries(generalDTO.getInitiativeSeries())
                 .checkPastOnboardingsSeries(generalDTO.getCheckPastOnboardingsSeries())
                 .pdfVoucherTemplate(generalDTO.getPdfVoucherTemplate())

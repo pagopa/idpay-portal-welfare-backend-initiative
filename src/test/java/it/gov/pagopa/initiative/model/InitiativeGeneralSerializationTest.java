@@ -19,14 +19,13 @@ class InitiativeGeneralSerializationTest {
     @Test
     void serialize_withVoucherConfiguration_exposesFields() {
         InitiativeGeneral general = InitiativeGeneral.builder().budgetCents(1000L).voucherDurationDays(30)
-                .dynamicVoucherEnabled(true).authorizationExpirationMinutes(15).maxTrx(5L).build();
+                .dynamicVoucherEnabled(true).authorizationExpirationMinutes(15).build();
 
         JsonNode node = jsonMapper.valueToTree(general);
 
         assertEquals(30, node.get("voucherDurationDays").asInt());
         assertTrue(node.get("dynamicVoucherEnabled").asBoolean());
         assertEquals(15, node.get("authorizationExpirationMinutes").asInt());
-        assertEquals(5L, node.get("maxTrx").asLong());
     }
 
     @Test
@@ -46,7 +45,6 @@ class InitiativeGeneralSerializationTest {
         assertNull(general.getVoucherDurationDays());
         assertNull(general.getDynamicVoucherEnabled());
         assertNull(general.getAuthorizationExpirationMinutes());
-        assertNull(general.getMaxTrx());
     }
 }
 

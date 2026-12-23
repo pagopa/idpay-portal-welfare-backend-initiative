@@ -140,9 +140,6 @@ public class InitiativeGeneralDTO extends InitiativeOrganizationInfoDTO {
     @Positive(message = "authorizationExpirationMinutes should be at least 1", groups = ValidationApiEnabledGroup.class)
     private Integer authorizationExpirationMinutes;
 
-    @JsonProperty("maxTrx")
-    private Long maxTrx;
-
     @JsonProperty("initiativeSeries")
     private String initiativeSeries;
 

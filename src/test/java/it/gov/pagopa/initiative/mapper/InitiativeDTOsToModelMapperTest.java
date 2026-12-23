@@ -501,14 +501,12 @@ class InitiativeDTOsToModelMapperTest {
         initiativeGeneral.setVoucherDurationDays(30);
         initiativeGeneral.setDynamicVoucherEnabled(true);
         initiativeGeneral.setAuthorizationExpirationMinutes(15);
-        initiativeGeneral.setMaxTrx(5L);
         Initiative initiativeActual = initiativeDTOsToModelMapper.toInitiative(initiativeGeneral);
 
         assertNotNull(initiativeActual.getGeneral());
         assertEquals(30, initiativeActual.getGeneral().getVoucherDurationDays());
         assertEquals(true, initiativeActual.getGeneral().getDynamicVoucherEnabled());
         assertEquals(15, initiativeActual.getGeneral().getAuthorizationExpirationMinutes());
-        assertEquals(5L, initiativeActual.getGeneral().getMaxTrx());
     }
 
     private void createInitiativeBaseFields(Initiative initiative) {

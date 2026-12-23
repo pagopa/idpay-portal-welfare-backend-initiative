@@ -192,7 +192,6 @@ public class InitiativeModelToDTOMapper {
                 .voucherDurationDays(general.getVoucherDurationDays())
                 .dynamicVoucherEnabled(general.getDynamicVoucherEnabled())
                 .authorizationExpirationMinutes(general.getAuthorizationExpirationMinutes())
-                .maxTrx(general.getMaxTrx())
                 .initiativeSeries(general.getInitiativeSeries())
                 .checkPastOnboardingsSeries(general.getCheckPastOnboardingsSeries())
                 .pdfVoucherTemplate(general.getPdfVoucherTemplate())
