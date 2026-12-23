@@ -500,12 +500,14 @@ class InitiativeDTOsToModelMapperTest {
         InitiativeGeneralDTO initiativeGeneral = createStep1InitiativeInfoDTOonlyInfoGeneral();
         initiativeGeneral.setVoucherDurationDays(30);
         initiativeGeneral.setDynamicVoucherEnabled(true);
+        initiativeGeneral.setExtendedVoucherEnabled(false);
         initiativeGeneral.setAuthorizationExpirationMinutes(15);
         Initiative initiativeActual = initiativeDTOsToModelMapper.toInitiative(initiativeGeneral);
 
         assertNotNull(initiativeActual.getGeneral());
         assertEquals(30, initiativeActual.getGeneral().getVoucherDurationDays());
         assertEquals(true, initiativeActual.getGeneral().getDynamicVoucherEnabled());
+        assertEquals(false, initiativeActual.getGeneral().getExtendedVoucherEnabled());
         assertEquals(15, initiativeActual.getGeneral().getAuthorizationExpirationMinutes());
     }
 
