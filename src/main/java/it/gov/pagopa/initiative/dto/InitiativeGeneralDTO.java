@@ -136,6 +136,12 @@ public class InitiativeGeneralDTO extends InitiativeOrganizationInfoDTO {
     @JsonProperty("dynamicVoucherEnabled")
     private Boolean dynamicVoucherEnabled;
 
+    /**
+     * Whether the extended voucher is issued at onboarding; when absent it is issued
+     */
+    @JsonProperty("extendedVoucherEnabled")
+    private Boolean extendedVoucherEnabled;
+
     @JsonProperty("authorizationExpirationMinutes")
     @Positive(message = "authorizationExpirationMinutes should be at least 1", groups = ValidationApiEnabledGroup.class)
     private Integer authorizationExpirationMinutes;

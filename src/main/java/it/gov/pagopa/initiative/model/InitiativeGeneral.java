@@ -44,6 +44,10 @@ public class InitiativeGeneral {
      */
     private Integer voucherDurationDays;
     private Boolean dynamicVoucherEnabled;
+    /**
+     * Whether the extended voucher is issued at onboarding (null means true)
+     */
+    private Boolean extendedVoucherEnabled;
     private Integer authorizationExpirationMinutes;
     /**
      * Label identifying the program/series the initiative belongs to
