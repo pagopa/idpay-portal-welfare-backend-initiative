@@ -7,7 +7,7 @@ import it.gov.pagopa.initiative.utils.constraint.SecondValueGreaterThanFirstWith
 import it.gov.pagopa.initiative.utils.constraint.initiative.beneficiary.IseeCodeMustHaveValueNumericConstraint;
 import it.gov.pagopa.initiative.utils.validator.ValidationApiEnabledGroup;
 import lombok.*;
-import org.springframework.lang.Nullable;
+import org.jspecify.annotations.Nullable;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
